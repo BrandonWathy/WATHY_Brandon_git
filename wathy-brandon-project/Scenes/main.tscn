@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://iv4cwutkv10y" path="res://assets/background.png" id="1_0wfyh"]
 [ext_resource type="Script" uid="uid://b5x6s6fy0sje7" path="res://scripts/main.gd" id="1_sugp2"]
 [ext_resource type="Texture2D" uid="uid://du163mgoakfgm" path="res://assets/hero.png" id="2_sugp2"]
+[ext_resource type="Texture2D" uid="uid://ck227gh5eycog" path="res://assets/snake_orange.png" id="4_jyhfs"]
 
 [node name="Main" type="Node" unique_id=1173372278]
 script = ExtResource("1_sugp2")
@@ -16,3 +17,8 @@ texture = ExtResource("1_0wfyh")
 position = Vector2(550, 341)
 scale = Vector2(0.46124032, 0.4612403)
 texture = ExtResource("2_sugp2")
+
+[node name="SnakeOrange" type="Sprite2D" parent="." unique_id=986466910]
+position = Vector2(340.5, 556.6827)
+scale = Vector2(0.59615386, 0.59615386)
+texture = ExtResource("4_jyhfs")
