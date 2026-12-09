@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c7ruom7b4idcx"
-path="res://.godot/imported/Snail.png-8a2ea6c0dec283a1bd9687dde11c90bc.ctex"
+path="res://.godot/imported/snail.png-fcf3e7bde07950097502b7f0acab5d9c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Snail.png"
-dest_files=["res://.godot/imported/Snail.png-8a2ea6c0dec283a1bd9687dde11c90bc.ctex"]
+source_file="res://Assets/snail.png"
+dest_files=["res://.godot/imported/snail.png-fcf3e7bde07950097502b7f0acab5d9c.ctex"]
 
 [params]
 
