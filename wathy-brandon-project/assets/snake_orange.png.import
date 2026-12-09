@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ck227gh5eycog"
-path="res://.godot/imported/snake_srange.png-3caea6cc5f8abcbe516bbd9949596574.ctex"
+path="res://.godot/imported/snake_orange.png-01586fc839ea2dd5f1bb525ab8731e4f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/snake_srange.png"
-dest_files=["res://.godot/imported/snake_srange.png-3caea6cc5f8abcbe516bbd9949596574.ctex"]
+source_file="res://assets/snake_orange.png"
+dest_files=["res://.godot/imported/snake_orange.png-01586fc839ea2dd5f1bb525ab8731e4f.ctex"]
 
 [params]
 
