@@ -5,18 +5,38 @@
 [ext_resource type="PackedScene" uid="uid://dtil7t0qect6k" path="res://scenes/hero.tscn" id="3_tbgi4"]
 [ext_resource type="Script" uid="uid://b5ree8ihudi3p" path="res://scripts/hero.gd" id="4_tefeu"]
 [ext_resource type="PackedScene" uid="uid://mfwdr6p36g3w" path="res://scenes/snakeorange.tscn" id="5_o6xl0"]
-[ext_resource type="Script" uid="uid://bk6mye37peyvu" path="res://scripts/snake_orange.gd" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://cr1wmcnfcu2mc" path="res://scenes/platform.tscn" id="6_tefeu"]
 
 [node name="Main" type="Node" unique_id=1173372278]
 script = ExtResource("1_sugp2")
 
-[node name="Background" type="Sprite2D" parent="." unique_id=1405065696]
+[node name="hero" parent="." unique_id=816216061 instance=ExtResource("3_tbgi4")]
+position = Vector2(46, 401)
+script = ExtResource("4_tefeu")
+
+[node name="Camera2D" type="Camera2D" parent="hero" unique_id=2144479279]
+limit_left = 0
+limit_top = 0
+limit_right = 4900
+limit_bottom = 648
+
+[node name="snakeorange" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
+position = Vector2(439, 527)
+
+[node name="Platform" parent="." unique_id=481702949 instance=ExtResource("6_tefeu")]
+position = Vector2(46, 485)
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1889343458]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="ParallaxBackground" unique_id=1143853094]
+motion_mirroring = Vector2(2470, 0)
+
+[node name="background" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1405065696]
 position = Vector2(583.5, 319.5)
 scale = Vector2(1.2080079, 0.6956097)
 texture = ExtResource("1_0wfyh")
 
-[node name="hero" parent="." unique_id=816216061 instance=ExtResource("3_tbgi4")]
-script = ExtResource("4_tefeu")
-
-[node name="snakeorange" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
-script = ExtResource("5_tbgi4")
+[node name="background2" type="Sprite2D" parent="ParallaxBackground/ParallaxLayer" unique_id=1668324417]
+position = Vector2(1819, 319.5)
+scale = Vector2(1.2080079, 0.6956097)
+texture = ExtResource("1_0wfyh")

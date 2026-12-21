@@ -11,9 +11,8 @@ height = 78.0
 script = ExtResource("2_3ly5r")
 
 [node name="SnakeOrange" type="Sprite2D" parent="." unique_id=1861971566]
-position = Vector2(467, 377)
 texture = ExtResource("1_j6drc")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2083547261]
-position = Vector2(467, 342)
+position = Vector2(0, -35)
 shape = SubResource("CapsuleShape2D_ymrsi")

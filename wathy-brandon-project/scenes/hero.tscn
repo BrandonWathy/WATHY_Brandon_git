@@ -8,10 +8,10 @@ radius = 31.016125
 [node name="Area2D" type="Area2D" unique_id=816216061]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=628374703]
-position = Vector2(500.25, 262.92444)
+position = Vector2(-1.2499695, -5.575531)
 scale = Vector2(0.47674435, 0.47674435)
 texture = ExtResource("1_3uyx6")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=79998945]
-position = Vector2(500, 270)
+position = Vector2(-1.5, 1.5)
 shape = SubResource("CircleShape2D_cea73")
