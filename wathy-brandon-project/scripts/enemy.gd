@@ -27,10 +27,18 @@ func _process(delta: float) -> void:
 			position.x += direction * speed * delta
 # Variable qui dit qu'on parcours une distance soit la nouvelle position moins la position de base qui nous donne alors la distance parcourue 
 			var traveled: float = position.x - start_position.x
-# Condition: s'il parcours la distance totale il revient en arrière puisque la distance en x devient négatif et une fois arrivé à 0 il repart avec un x positif
+# Condition: s'il parcours la distance totale il revient en arrière puisque la direction en x devient négatif et une fois arrivé à 0 il repart avec un x positif
 			if traveled >= travel_distance:
-				direction = -1
+				direction = -1.0
 			elif traveled <= 0.0: 
-				direction = 1
+				direction = 1.0
 		MovementType.VERTICAL:
 			position.y += direction *speed * delta
+			var traveled: float = position.y - start_position.y
+# Condition: s'il parcours la distance totale il revient en haut puisque la direction en y devient négatif et une fois arrivé à 0 il repart avec un y positif vers le bas
+			if traveled >= travel_distance:
+				direction = -1.0
+			elif traveled <= 0.0: 
+				direction = 1.0
+func _on_area_entered(area: Area2D)->void:
+	if area

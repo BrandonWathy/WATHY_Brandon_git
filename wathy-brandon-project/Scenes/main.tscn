@@ -22,6 +22,10 @@ limit_bottom = 648
 
 [node name="enemy" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
 position = Vector2(439, 527)
+speed = null
+damage = null
+movement_type = 0
+travel_distance = 200.0
 
 [node name="Platform" parent="." unique_id=481702949 instance=ExtResource("6_tefeu")]
 position = Vector2(46, 485)
