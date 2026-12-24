@@ -20,7 +20,7 @@ limit_top = 0
 limit_right = 4900
 limit_bottom = 648
 
-[node name="snakeorange" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
+[node name="enemy" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
 position = Vector2(439, 527)
 
 [node name="Platform" parent="." unique_id=481702949 instance=ExtResource("6_tefeu")]
