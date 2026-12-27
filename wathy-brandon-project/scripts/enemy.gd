@@ -1,4 +1,7 @@
 extends Area2D
+
+class_name Enemy
+
 # Enum avec comme choix le mouvement vertical ou horizontal
 enum MovementType {VERTICAL , HORIZONTAL}
 
@@ -21,6 +24,8 @@ func _ready() -> void:
 	start_position = position 
 # Connecte le signal area_entered avec la fonction _on_area_entered des Area2D qui se touchent pour vérifier la collision dès le départ du jeu
 	area_entered.connect(_on_area_entered)
+	
+	
 	
 func _process(delta: float) -> void: 
 # Match avec l'enum et définit le type de mouvement en fonction de celui de l'enum 

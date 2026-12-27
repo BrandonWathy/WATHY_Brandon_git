@@ -9,8 +9,10 @@
 [ext_resource type="PackedScene" uid="uid://dt6cyq07xfpvw" path="res://scenes/snakegreen.tscn" id="7_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://hj0grqhp8or6" path="res://scenes/snail.tscn" id="8_tipki"]
 
-[node name="Main" type="Node" unique_id=1173372278]
+[node name="Main" type="Node" unique_id=1173372278 node_paths=PackedStringArray("enemies")]
 script = ExtResource("1_sugp2")
+enemies = [NodePath("Snail1"), NodePath("SnakeGreen1"), NodePath("SnakeOrange1")]
+difficulty = 1.5
 
 [node name="hero" parent="." unique_id=816216061 instance=ExtResource("3_tbgi4")]
 position = Vector2(46, 406)
