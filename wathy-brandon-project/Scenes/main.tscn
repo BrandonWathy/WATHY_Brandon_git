@@ -6,12 +6,14 @@
 [ext_resource type="Script" uid="uid://b5ree8ihudi3p" path="res://scripts/hero.gd" id="4_tefeu"]
 [ext_resource type="PackedScene" uid="uid://mfwdr6p36g3w" path="res://scenes/snakeorange.tscn" id="5_o6xl0"]
 [ext_resource type="PackedScene" uid="uid://cr1wmcnfcu2mc" path="res://scenes/platform.tscn" id="6_tefeu"]
+[ext_resource type="PackedScene" uid="uid://dt6cyq07xfpvw" path="res://scenes/snakegreen.tscn" id="7_o6xl0"]
+[ext_resource type="PackedScene" uid="uid://hj0grqhp8or6" path="res://scenes/snail.tscn" id="8_tipki"]
 
 [node name="Main" type="Node" unique_id=1173372278]
 script = ExtResource("1_sugp2")
 
 [node name="hero" parent="." unique_id=816216061 instance=ExtResource("3_tbgi4")]
-position = Vector2(46, 401)
+position = Vector2(46, 406)
 script = ExtResource("4_tefeu")
 
 [node name="Camera2D" type="Camera2D" parent="hero" unique_id=2144479279]
@@ -20,15 +22,13 @@ limit_top = 0
 limit_right = 4900
 limit_bottom = 648
 
-[node name="enemy" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
-position = Vector2(439, 527)
-speed = null
-damage = null
+[node name="SnakeOrange1" parent="." unique_id=326954972 instance=ExtResource("5_o6xl0")]
+position = Vector2(439, 450)
 movement_type = 0
 travel_distance = 200.0
 
 [node name="Platform" parent="." unique_id=481702949 instance=ExtResource("6_tefeu")]
-position = Vector2(46, 485)
+position = Vector2(2468, 492)
 
 [node name="ParallaxBackground" type="ParallaxBackground" parent="." unique_id=1889343458]
 
@@ -44,3 +44,13 @@ texture = ExtResource("1_0wfyh")
 position = Vector2(1819, 319.5)
 scale = Vector2(1.2080079, 0.6956097)
 texture = ExtResource("1_0wfyh")
+
+[node name="SnakeGreen1" parent="." unique_id=1648578390 instance=ExtResource("7_o6xl0")]
+position = Vector2(674, 182)
+movement_type = 0
+travel_distance = 200.0
+
+[node name="Snail1" parent="." unique_id=316399406 instance=ExtResource("8_tipki")]
+position = Vector2(685, 419)
+speed = 100.0
+travel_distance = 200.0

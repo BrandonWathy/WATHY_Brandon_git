@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://hj0grqhp8or6"]
+
+[ext_resource type="Script" uid="uid://bk6mye37peyvu" path="res://scripts/enemy.gd" id="1_oqbjf"]
+[ext_resource type="Texture2D" uid="uid://c7ruom7b4idcx" path="res://assets/snail.png" id="2_oqbjf"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_er827"]
+radius = 22.0
+height = 70.0
+
+[node name="Area2D" type="Area2D" unique_id=326954972]
+script = ExtResource("1_oqbjf")
+
+[node name="Enemy" type="Sprite2D" parent="." unique_id=1861971566]
+texture = ExtResource("2_oqbjf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2083547261]
+position = Vector2(0, 1)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_er827")

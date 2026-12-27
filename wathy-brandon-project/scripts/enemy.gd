@@ -19,6 +19,8 @@ var direction: float = 1.0
 func _ready() -> void: 
 # Position de départ
 	start_position = position 
+# Connecte le signal area_entered avec la fonction _on_area_entered des Area2D qui se touchent pour vérifier la collision dès le départ du jeu
+	area_entered.connect(_on_area_entered)
 	
 func _process(delta: float) -> void: 
 # Match avec l'enum et définit le type de mouvement en fonction de celui de l'enum 
@@ -41,4 +43,5 @@ func _process(delta: float) -> void:
 			elif traveled <= 0.0: 
 				direction = 1.0
 func _on_area_entered(area: Area2D)->void:
-	if area
+	if area is Hero: 
+		area.take_damage(damage)
